@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สั่งอาหารร้าน ป.ขาหมู</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>ร้าน ป.ขาหมู</h1>
+            <p>กรุณาใส่ข้อมูลเพื่อสั่งอาหาร</p>
+        </header>
+
+        <form id="order-form">
+            <div class="form-group">
+                <label for="customer-name">ชื่อของคุณ:</label>
+                <input type="text" id="customer-name" required>
+            </div>
+
+            <div id="menu-container">
+                <p id="loading-menu">กำลังโหลดเมนูอาหาร...</p>
+            </div>
+
+            <div class="form-group">
+                 <button type="button" id="get-location-btn">📍 ขอตำแหน่งปัจจุบัน</button>
+                 <small id="location-status">ยังไม่ได้ระบุตำแหน่ง</small>
+            </div>
+            
+            <div id="total-price-container">
+                 <strong>ยอดรวม: <span id="total-price-value">0</span> บาท</strong>
+                 </div>
+            
+
+            <button type="submit" id="submit-btn">สั่งอาหาร</button>
+        </form>
+        <div id="status-message"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 1rem 0;
+}
+.container {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    width: 90%;
+    max-width: 450px;
+}
+header { text-align: center; margin-bottom: 1.5rem; }
+h1 { color: #333; }
+.form-group { margin-bottom: 1rem; }
+label { display: block; margin-bottom: 0.5rem; font-weight: bold; }
+input[type="text"] {
+    width: 100%;
+    padding: 0.5rem;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+button {
+    width: 100%;
+    padding: 0.75rem;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+button:hover { background-color: #218838; }
+#get-location-btn { background-color: #007bff; margin-bottom: 0.5rem; }
+#get-location-btn:hover { background-color: #0056b3; }
+#status-message { margin-top: 1rem; text-align: center; font-weight: bold; }
+#location-status { display: block; text-align: center; font-style: italic; color: #666; margin-top: 0.5rem; }
+
+/* --- Styles for Dynamic Menu --- */
+.menu-item-dynamic {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+    border: 1px solid #eee;
+    padding: 0.75rem;
+    border-radius: 8px;
+}
+.menu-item-dynamic img {
+    width: 60px;
+    height: 60px;
+    border-radius: 4px;
+    margin-right: 15px;
+    object-fit: cover;
+}
+.menu-item-info { flex-grow: 1; }
+.menu-item-info span { display: block; font-weight: bold; }
+.menu-item-info small { color: #555; }
+.menu-item-dynamic input {
+    width: 60px;
+    text-align: center;
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+#loading-menu { text-align: center; color: #888; }
+#total-price-container {
+    text-align: right;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    padding: 0.5rem;
+}
